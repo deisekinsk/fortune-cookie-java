@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fdf6ec; /* Fundo creme suave */
+    color: #4a3520;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 16px;
+}
+
+.container {
+    width: 100%;
+    max-width: 520px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cookie {
+    font-size: 4.5rem;
+    margin-bottom: 12px;
+    line-height: 1;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #5c3a18;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #8c6d4f;
+    margin-bottom: 28px;
+}
+
+/* Cartão branco da mensagem */
+.message-card {
+    background-color: #ffffff;
+    width: 100%;
+    min-height: 180px;
+    padding: 32px 28px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(92, 58, 24, 0.08);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#sentence {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: #3d2b1a;
+}
+
+/* Container dos botões e busca */
+.actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 260px;
+    margin: 28px auto 0;
+}
+
+.actions button,
+.actions input {
+    width: 100%;
+    padding: 13px 20px;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: all 0.2s ease;
+}
+
+/* Botão principal (Abrir outro acarajé) */
+#next-button {
+    background-color: #9c6635;
+    color: #ffffff;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(156, 102, 53, 0.25);
+}
+
+#next-button:hover {
+    background-color: #825228;
+    transform: translateY(-1px);
+}
+
+/* Texto divisor */
+.divider-text {
+    width: 100%;
+    color: #6b533b;
+    font-size: 0.85rem;
+    margin: 6px 0 2px;
+}
+
+/* Campo de digitar o ID */
+#sentence-id {
+    border: 2px solid #9c6635;
+    background-color: #ffffff;
+    color: #4a3520;
+    text-align: center;
+    outline: none;
+}
+
+#sentence-id::placeholder {
+    color: #9c6635;
+    opacity: 0.75;
+}
+
+#sentence-id:focus {
+    border-color: #825228;
+    box-shadow: 0 0 0 3px rgba(156, 102, 53, 0.18);
+}
+
+/* Botão secundário (Buscar por ID) */
+#search-button {
+    background-color: transparent;
+    color: #9c6635;
+    border: 2px solid #9c6635;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#search-button:hover {
+    background-color: rgba(156, 102, 53, 0.1);
+    transform: translateY(-1px);
+}
+
+footer {
+    margin-top: 32px;
+    font-size: 0.85rem;
+    color: #8c6d4f;
+}

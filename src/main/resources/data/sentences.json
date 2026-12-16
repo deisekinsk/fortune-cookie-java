@@ -1,0 +1,430 @@
+[
+  {
+    "id": 1,
+    "text": "A escuridão não pode expulsar a escuridão; apenas a luz pode fazer isso. O ódio não pode expulsar o ódio; apenas o amor pode fazer isso. — Martin Luther King Jr."
+  },
+  {
+    "id": 2,
+    "text": "Não aceito mais as coisas que não posso mudar, estou mudando as coisas que não posso aceitar. — Angela Davis"
+  },
+  {
+    "id": 3,
+    "text": "Eles combinaram de nos matar, e nós combinamos de não morrer. — Conceição Evaristo"
+  },
+  {
+    "id": 4,
+    "text": "Eu me amo. E quanto mais você se ama, menos bobagens você tolera. — Serena Williams"
+  },
+  {
+    "id": 5,
+    "text": "Você não pode ter medo de falhar. É a única maneira de ter sucesso — você não vai ter sucesso o tempo todo, e eu sei disso. — LeBron James"
+  },
+  {
+    "id": 6,
+    "text": "Se você quer tornar o mundo um lugar melhor, olhe para si mesmo e faça uma mudança. — Michael Jackson"
+  },
+  {
+    "id": 7,
+    "text": "Nunca seja limitado pela imaginação limitada de outras pessoas. — Mae Jemison"
+  },
+  {
+    "id": 8,
+    "text": "O sucesso não é sobre quanto dinheiro você ganha, mas a diferença que você faz na vida das pessoas. — Michelle Obama"
+  },
+  {
+    "id": 9,
+    "text": "Eu falhei mais de 9.000 arremessos na minha carreira. Perdi quase 300 jogos. Por isso eu tive sucesso. — Michael Jordan"
+  },
+  {
+    "id": 10,
+    "text": "A educação é o passaporte para o futuro, pois o amanhã pertence àqueles que se preparam para ele hoje. — Malcolm X"
+  },
+  {
+    "id": 11,
+    "text": "Quando uma mulher negra se movimenta, toda a estrutura da sociedade se movimenta com ela. — Angela Davis"
+  },
+  {
+    "id": 12,
+    "text": "A minha escrita é contaminada pela condição de mulher negra. — Conceição Evaristo"
+  },
+  {
+    "id": 13,
+    "text": "Sempre parece impossível até que seja feito. — Nelson Mandela"
+  },
+  {
+    "id": 14,
+    "text": "Eu odiava cada minuto de treinamento, mas dizia: 'Não desista. Sofra agora e viva o resto da sua vida como um campeão'. — Muhammad Ali"
+  },
+  {
+    "id": 15,
+    "text": "As pessoas vão esquecer o que você disse, vão esquecer o que você fez, mas nunca vão esquecer como você as fez sentir. — Maya Angelou"
+  },
+  {
+    "id": 16,
+    "text": "O preconceito é um fardo que confunde o passado, ameaça o futuro e torna o presente inacessível. — Maya Angelou"
+  },
+  {
+    "id": 17,
+    "text": "A coisa mais sedutora sobre a arte é a personalidade do próprio artista. — Jean-Michel Basquiat"
+  },
+  {
+    "id": 18,
+    "text": "Não importa de onde você vem. Tudo o que importa é para onde você está indo. — Ella Fitzgerald"
+  },
+  {
+    "id": 19,
+    "text": "Se não houver luta, não há progresso. — Frederick Douglass"
+  },
+  {
+    "id": 20,
+    "text": "A mudança não virá se esperarmos por outra pessoa ou por outro tempo. Nós somos aqueles por quem estávamos esperando. — Barack Obama"
+  },
+  {
+    "id": 21,
+    "text": "Nem tudo o que se enfrenta pode ser modificado, mas nada pode ser modificado até que seja enfrentado. — James Baldwin"
+  },
+  {
+    "id": 22,
+    "text": "O negro não é um problema. O problema é o racismo. — Djamila Ribeiro"
+  },
+  {
+    "id": 23,
+    "text": "Não deixe que ninguém diga que você não pode fazer algo. Se você tem um sonho, tem que protegê-lo. — Will Smith"
+  },
+  {
+    "id": 24,
+    "text": "Não se pode separar paz de liberdade, porque ninguém pode estar em paz a menos que tenha sua liberdade. — Malcolm X"
+  },
+  {
+    "id": 25,
+    "text": "O único lugar onde você pode falhar é se não tentar. — Viola Davis"
+  },
+  {
+    "id": 26,
+    "text": "A única coisa que separa as mulheres negras de qualquer outra pessoa é a oportunidade. — Viola Davis"
+  },
+  {
+    "id": 27,
+    "text": "Se você não tem confiança, você sempre encontrará uma maneira de não vencer. — Carl Lewis"
+  },
+  {
+    "id": 28,
+    "text": "Temos que falar sobre libertar mentes tanto quanto sobre libertar a sociedade. — Angela Davis"
+  },
+  {
+    "id": 29,
+    "text": "A injustiça em qualquer lugar é uma ameaça à justiça em todo lugar. — Martin Luther King Jr."
+  },
+  {
+    "id": 30,
+    "text": "O sucesso não é um acidente. É trabalho duro, perseverança, aprendizado, estudo, sacrifício e, acima de tudo, amor pelo que você está fazendo. — Pelé"
+  },
+  {
+    "id": 31,
+    "text": "Em um mundo cheio de ódio, ainda precisamos ousar ter esperança. — Michael Jackson"
+  },
+  {
+    "id": 32,
+    "text": "Eu nunca perco. Ou eu ganho, ou eu aprendo. — Nelson Mandela"
+  },
+  {
+    "id": 33,
+    "text": "A liberdade nunca é voluntariamente dada pelo opressor; ela deve ser exigida pelo oprimido. — Martin Luther King Jr."
+  },
+  {
+    "id": 34,
+    "text": "Você pode não controlar todos os eventos que acontecem com você, mas pode decidir não ser reduzido por eles. — Maya Angelou"
+  },
+  {
+    "id": 35,
+    "text": "O compromisso é uma parte enorme do que eu sou e do que eu acredito. — LeBron James"
+  },
+  {
+    "id": 36,
+    "text": "Sonhe grande, trabalhe duro, mantenha o foco e cerque-se de boas pessoas. — Usain Bolt"
+  },
+  {
+    "id": 37,
+    "text": "Ser negro e consciente nos Estados Unidos é estar em um estado de raiva quase constante. — James Baldwin"
+  },
+  {
+    "id": 38,
+    "text": "O racismo no Brasil é um crime perfeito, pois a própria vítima é responsabilizada por ele. — Kabengele Munanga"
+  },
+  {
+    "id": 39,
+    "text": "Ninguém vai lhe dar a educação que você precisa para derrubá-los. — Assata Shakur"
+  },
+  {
+    "id": 40,
+    "text": "A arte de viver consiste em tirar o maior bem do maior mal. — Machado de Assis"
+  },
+  {
+    "id": 41,
+    "text": "A gente não nasce negro, a gente se torna negro. É uma conquista dura, cruel e que se desenvolve pela vida da gente afora. — Lélia Gonzalez"
+  },
+  {
+    "id": 42,
+    "text": "Eu não sou um homem negro que joga golfe. Eu sou um jogador de golfe que por acaso é negro. — Tiger Woods"
+  },
+  {
+    "id": 43,
+    "text": "A coragem não é a ausência do medo, mas o triunfo sobre ele. — Nelson Mandela"
+  },
+  {
+    "id": 44,
+    "text": "Se há um livro que você quer ler, mas ainda não foi escrito, então você deve escrevê-lo. — Toni Morrison"
+  },
+  {
+    "id": 45,
+    "text": "Não há maior agonia do que carregar uma história não contada dentro de você. — Maya Angelou"
+  },
+  {
+    "id": 46,
+    "text": "Enquanto houver racismo, não haverá democracia. — Abdias do Nascimento"
+  },
+  {
+    "id": 47,
+    "text": "O poder não é dado a você. Você tem que tomá-lo. — Beyoncé"
+  },
+  {
+    "id": 48,
+    "text": "A nossa escrevivência não pode ser lida como histórias para 'ninar os da casa grande', e sim para incomodá-los em seus sonos injustos. — Conceição Evaristo"
+  },
+  {
+    "id": 49,
+    "text": "Se você não tem críticos, provavelmente não terá sucesso. — Malcolm X"
+  },
+  {
+    "id": 50,
+    "text": "O amor próprio não é egoísmo; você não pode amar os outros de verdade até que saiba amar a si mesmo. — RuPaul"
+  },
+  {
+    "id": 51,
+    "text": "A maior aventura que você pode empreender é viver a vida dos seus sonhos. — Oprah Winfrey"
+  },
+  {
+    "id": 52,
+    "text": "Transforme suas feridas em sabedoria. — Oprah Winfrey"
+  },
+  {
+    "id": 53,
+    "text": "Quando você decide não ter medo, você pode encontrar grandes amigos nos lugares mais improváveis. — Chadwick Boseman"
+  },
+  {
+    "id": 54,
+    "text": "O propósito é um elemento essencial de você. É a razão pela qual você está no planeta neste momento específico da história. — Chadwick Boseman"
+  },
+  {
+    "id": 55,
+    "text": "Se você quer voar, tem que abrir mão das coisas que pesam sobre você. — Toni Morrison"
+  },
+  {
+    "id": 56,
+    "text": "A melhor coisa é perceber que você é quem você é, e você tem que trabalhar com o que tem. — Zendaya"
+  },
+  {
+    "id": 57,
+    "text": "Não deixe que o sucesso suba à sua cabeça e o fracasso ao seu coração. — Will Smith"
+  },
+  {
+    "id": 58,
+    "text": "Eu sou uma mulher negra e não tenho medo de nada. — Elza Soares"
+  },
+  {
+    "id": 59,
+    "text": "O futuro é ancestral. — Ailton Krenak"
+  },
+  {
+    "id": 60,
+    "text": "Não basta não ser racista, é preciso ser antirracista. — Angela Davis"
+  },
+  {
+    "id": 61,
+    "text": "O verdadeiro teste de um homem não é onde ele está em momentos de conforto, mas onde ele fica em tempos de desafio e controvérsia. — Martin Luther King Jr."
+  },
+  {
+    "id": 62,
+    "text": "Um povo sem conhecimento de sua história passada, origem e cultura é como uma árvore sem raízes. — Marcus Garvey"
+  },
+  {
+    "id": 63,
+    "text": "Emancipem-se da escravidão mental; ninguém além de nós mesmos pode libertar nossas mentes. — Bob Marley"
+  },
+  {
+    "id": 64,
+    "text": "A grandeza de um homem não está no quanto de riqueza ele adquire, mas em sua integridade e sua habilidade de afetar positivamente aqueles ao seu redor. — Bob Marley"
+  },
+  {
+    "id": 65,
+    "text": "Não ganhe o mundo e perca sua alma; sabedoria é melhor que prata e ouro. — Bob Marley"
+  },
+  {
+    "id": 66,
+    "text": "Sem compromisso, você nunca começará. Sem consistência, você nunca terminará. — Denzel Washington"
+  },
+  {
+    "id": 67,
+    "text": "A sorte é quando uma oportunidade aparece e você está preparado para ela. — Denzel Washington"
+  },
+  {
+    "id": 68,
+    "text": "Faça o que você tem que fazer, para que possa fazer o que você quer fazer. — Denzel Washington"
+  },
+  {
+    "id": 69,
+    "text": "Na corrida, há sempre coisas que você pode aprender, a cada dia. Há sempre espaço para melhorar. — Lewis Hamilton"
+  },
+  {
+    "id": 70,
+    "text": "Eu não aspiro ser como outros pilotos — aspiro ser único à minha própria maneira. — Lewis Hamilton"
+  },
+  {
+    "id": 71,
+    "text": "A coisa mais importante é tentar inspirar as pessoas para que elas possam ser ótimas no que quiserem fazer. — Kobe Bryant"
+  },
+  {
+    "id": 72,
+    "text": "Se você tem medo de falhar, provavelmente vai falhar. — Kobe Bryant"
+  },
+  {
+    "id": 73,
+    "text": "Heróis vêm e vão, mas lendas são para sempre. — Kobe Bryant"
+  },
+  {
+    "id": 74,
+    "text": "Tudo negativo — pressão, desafios — é uma oportunidade para eu crescer. — Kobe Bryant"
+  },
+  {
+    "id": 75,
+    "text": "A melhor maneira de garantir uma perda é desistir. — Morgan Freeman"
+  },
+  {
+    "id": 76,
+    "text": "Aprender a ficar parado, a realmente ficar parado e deixar a vida acontecer — essa quietude se torna um esplendor. — Morgan Freeman"
+  },
+  {
+    "id": 77,
+    "text": "Eu não sou a próxima Usain Bolt ou Michael Phelps. Eu sou a primeira Simone Biles. — Simone Biles"
+  },
+  {
+    "id": 78,
+    "text": "Prefiro me arrepender dos riscos que não corri do que das chances que não aproveitei. — Simone Biles"
+  },
+  {
+    "id": 79,
+    "text": "O sucesso de cada mulher deve ser a inspiração para outra. Devemos levantar umas às outras. — Serena Williams"
+  },
+  {
+    "id": 80,
+    "text": "Uma campeã é definida não pelas suas vitórias, mas por como ela consegue se recuperar quando cai. — Serena Williams"
+  },
+  {
+    "id": 81,
+    "text": "O talento vence jogos, mas só o trabalho em equipe ganha campeonatos. — Michael Jordan"
+  },
+  {
+    "id": 82,
+    "text": "Algumas pessoas querem que aconteça, algumas desejam que aconteça, outras fazem acontecer. — Michael Jordan"
+  },
+  {
+    "id": 83,
+    "text": "Posso aceitar o fracasso, todos falham em alguma coisa. Mas não posso aceitar não tentar. — Michael Jordan"
+  },
+  {
+    "id": 84,
+    "text": "Não conte os dias, faça os dias contarem. — Muhammad Ali"
+  },
+  {
+    "id": 85,
+    "text": "Aquele que não é corajoso o suficiente para correr riscos não conquistará nada na vida. — Muhammad Ali"
+  },
+  {
+    "id": 86,
+    "text": "Impossível é apenas uma palavra grande jogada ao vento por homens pequenos que acham mais fácil viver no mundo que lhes foi dado do que explorar o poder que têm para mudá-lo. — Muhammad Ali"
+  },
+  {
+    "id": 87,
+    "text": "A maior glória em viver não está em nunca cair, mas em nos levantar cada vez que caímos. — Nelson Mandela"
+  },
+  {
+    "id": 88,
+    "text": "A educação é a arma mais poderosa que você pode usar para mudar o mundo. — Nelson Mandela"
+  },
+  {
+    "id": 89,
+    "text": "Ninguém nasce odiando outra pessoa pela cor de sua pele, por sua origem ou ainda por sua religião. Para odiar, as pessoas precisam aprender, e se podem aprender a odiar, podem ser ensinadas a amar. — Nelson Mandela"
+  },
+  {
+    "id": 90,
+    "text": "A fé é dar o primeiro passo mesmo quando você não vê a escada inteira. — Martin Luther King Jr."
+  },
+  {
+    "id": 91,
+    "text": "Eu tenho um sonho de que meus quatro pequenos filhos viverão um dia em uma nação onde não serão julgados pela cor de sua pele, mas pelo conteúdo de seu caráter. — Martin Luther King Jr."
+  },
+  {
+    "id": 92,
+    "text": "O tempo é sempre certo para fazer o que é certo. — Martin Luther King Jr."
+  },
+  {
+    "id": 93,
+    "text": "Se você não pode voar, então corra; se não pode correr, então ande; se não pode andar, então rasteje, mas o que quer que faça, você tem que continuar seguindo em frente. — Martin Luther King Jr."
+  },
+  {
+    "id": 94,
+    "text": "Aprendi ao longo dos anos que, quando a mente está decidida, isso diminui o medo. — Rosa Parks"
+  },
+  {
+    "id": 95,
+    "text": "As pessoas sempre dizem que eu não cedi meu assento porque estava cansada, mas isso não é verdade. Eu não estava cansada fisicamente... Não, a única coisa de que eu estava cansada era de ceder. — Rosa Parks"
+  },
+  {
+    "id": 96,
+    "text": "A revolução não será televisionada. — Gil Scott-Heron"
+  },
+  {
+    "id": 97,
+    "text": "A música é a arma do futuro. — Fela Kuti"
+  },
+  {
+    "id": 98,
+    "text": "Não importa de onde você seja, seus sonhos são válidos. — Lupita Nyong'o"
+  },
+  {
+    "id": 99,
+    "text": "Você não pode depender de outras pessoas para validar quem você é. — Lupita Nyong'o"
+  },
+  {
+    "id": 100,
+    "text": "A beleza negra não é uma tendência, é uma realidade eterna. — Taís Araújo"
+  },
+  {
+    "id": 101,
+    "text": "O silêncio dos bons é mais ensurdecedor do que o barulho dos maus. — Martin Luther King Jr."
+  },
+  {
+    "id": 102,
+    "text": "A terra é a nossa mãe; não podemos vendê-la nem destruí-la, pois somos parte dela. — Davi Kopenawa"
+  },
+  {
+    "id": 103,
+    "text": "Lugar de fala não é sobre proibir ninguém de falar, mas sobre entender de onde cada um fala. — Djamila Ribeiro"
+  },
+  {
+    "id": 104,
+    "text": "Antes do Brasil da coroa, existe o Brasil do cocar. — Célia Xakriabá"
+  },
+  {
+    "id": 105,
+    "text": "Nunca mais um Brasil sem nós. — Sônia Guajajara"
+  },
+  {
+    "id": 106,
+    "text": "Tudo que nós tem é nós. — Emicida"
+  },
+  {
+    "id": 107,
+    "text": "Permita que eu fale, não as minhas cicatrizes. Elas são coadjuvantes, não, melhor, figurantes, que nem devia tá aqui. — Emicida"
+  }
+]

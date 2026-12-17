@@ -1,4 +1,4 @@
-# Acarajé da Sorte 🍪
+# Acarajé da Sorte 🍤
 
 A simple fortune cookie web application built with **Java 21 and Spring Boot**.
 
